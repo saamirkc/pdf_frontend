@@ -92,12 +92,12 @@ the frontend can't work around a missing origin.
 
 ## Deploy to Render (Docker web service — recommended)
 
-This repo includes a `Dockerfile` + `nginx.conf` that build the Angular app
+This repo includes a `../Dockerfile` + `nginx.conf` that build the Angular app
 and serve the static files.
 
 1. Push this folder to a GitHub repo.
 2. Render dashboard → **New → Web Service** → connect the repo.
-3. Render detects the `Dockerfile` automatically (**Environment: Docker**).
+3. Render detects the `../Dockerfile` automatically (**Environment: Docker**).
    No build/start command fields needed — the Dockerfile handles both.
 4. Deploy. Render builds the image (`npm install && npm run build`, then
    copies the output into an nginx image) and serves it on port 80.
